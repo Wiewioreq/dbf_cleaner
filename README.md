@@ -1,15 +1,15 @@
-# DBF Record Cleaner
+# DBF Cleaner
 
-Python tool for processing legacy DBF records, with separate graphical and command-line interfaces. The repository contains the modular v2.0 implementation.
+Version 2 modular DBF analysis and cleanup utility with CLI and GUI, validation, diagnosis and backup handling.
 
-## Repository layout
+## Running locally
 
-- `dbf_cleaner_v2/core/` – configuration, models and processing logic
-- `dbf_cleaner_v2/gui/` – desktop interface
-- `dbf_cleaner_v2/cli/` – command-line interface
-- `dbf_cleaner_v2/tests/` – test code
-- [Build guide](dbf_cleaner_v2/README_BUILD.txt) – Windows build instructions
+```sh
+python dbf_cleaner_v2/main_gui.py
+```
 
-## Development and safety
+Install the dependencies in dbf_cleaner_v2/requirements.txt and test on copies of DBF files. The supplied unit test is a placeholder, not comprehensive test coverage.
 
-The original build targets Python 3.7 x86 for legacy Windows environments. This is an end-of-life Python version; use an isolated build environment if reproducing that target. Review the processor and configuration, work on copies of database files, and verify output before applying changes to live data.
+## Security
+
+Configure placeholders locally; never commit secrets, generated reports or customer files. This source snapshot has undergone static review; integration and production tests have not been run.

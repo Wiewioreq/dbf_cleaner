@@ -1,4 +1,3 @@
-
 import os
 import logging
 from typing import Any, Dict
@@ -28,9 +27,9 @@ def load_config(config_path: str = 'config.yaml') -> Dict[str, Any]:
                 cfg.update(settings)
         except Exception:
             pass
-    # Normalize log level
+
     level = str(cfg.get('log_level', 'INFO')).upper()
-    if level not in ('DEBUG','INFO','WARNING','ERROR','CRITICAL'):
+    if level not in ('DEBUG', 'INFO', 'WARNING', 'ERROR', 'CRITICAL'):
         level = 'INFO'
     cfg['log_level'] = level
     return cfg
